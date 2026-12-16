@@ -1,1 +1,69 @@
-<h1>Tech Blog Home</h1>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة التقنية | Tech Blog</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.7; }
+        header { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: white; padding: 2.5rem 1rem; text-align: center; }
+        header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+        header p { opacity: 0.9; font-size: 1.05rem; }
+        nav { background: var(--card); box-shadow: 0 2px 10px rgba(0,0,0,0.05); padding: 1rem; display: flex; justify-content: center; gap: 2rem; position: sticky; top: 0; z-index: 10; }
+        nav a { text-decoration: none; color: var(--primary); font-weight: 600; transition: 0.3s; }
+        nav a:hover, nav a.active { color: var(--accent); }
+        .container { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .card { background: var(--card); border-radius: 12px; padding: 1.8rem; box-shadow: 0 4px 15px rgba(0,0,0,0.04); border: 1px solid #e2e8f0; transition: transform 0.2s; display: flex; flex-direction: column; justify-content: space-between; }
+        .card:hover { transform: translateY(-5px); border-color: var(--accent); }
+        .badge { display: inline-block; background: #dbeafe; color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem; width: fit-content; }
+        .card h2 { color: var(--primary); font-size: 1.3rem; margin-bottom: 0.75rem; }
+        .card p { font-size: 0.95rem; margin-bottom: 1.5rem; color: #475569; }
+        .btn { display: inline-block; background: var(--accent); color: white; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 600; text-align: center; transition: 0.3s; }
+        .btn:hover { background: #1d4ed8; }
+        footer { text-align: center; padding: 2rem; margin-top: 3rem; background: var(--primary); color: #cbd5e1; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>المدونة التقنية | Tech Blog</h1>
+        <p>منصة معرفية متخصصة في الحوسبة السحابية، إدارة النسخ، وأدوات التطوير الحديثة</p>
+    </header>
+    <nav>
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="post1.html">مفهوم Git</a>
+        <a href="post2.html">الحوسبة السحابية</a>
+    </nav>
+    <main class="container">
+        <div class="grid">
+            <article class="card">
+                <div>
+                    <span class="badge">إدارة النسخ</span>
+                    <h2>ما هو نظام Git وكيف يغيّر طريقة عمل المبرمجين؟</h2>
+                    <p>تعرّف على نظام التحكم في الإصدارات الموزع، وكيفية تتبع التعديلات والعمل الجماعي باحترافية.</p>
+                </div>
+                <a href="post1.html" class="btn">اقرأ التدوينة كاملة ←</a>
+            </article>
+            <article class="card">
+                <div>
+                    <span class="badge">الحوسبة السحابية</span>
+                    <h2>مقدمة شاملة في الحوسبة السحابية Cloud Computing</h2>
+                    <p>استكشف نماذج الخدمات السحابية وأهميتها في تسريع بناء واستضافة التطبيقات الحديثة.</p>
+                </div>
+                <a href="post2.html" class="btn">اقرأ التدوينة كاملة ←</a>
+            </article>
+        </div>
+    </main>
+    <footer>
+        <p>مشروع مقرر الحوسبة السحابية - المستوى الرابع تقنية معلومات | إعداد: أميرة سويد وفريق العمل</p>
+    </footer>
+</body>
+</html>
