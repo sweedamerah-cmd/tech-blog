@@ -12,8 +12,11 @@
         .article-container { max-width: 800px; margin: 2.5rem auto; background: #ffffff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.04); border: 1px solid #e2e8f0; }
         .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 1rem; }
         h1 { color: #0f172a; margin-bottom: 0.5rem; }
-        h2 { color: #1e3a8a; margin-top: 1.8rem; }
+        h2 { color: #1e3a8a; margin-top: 1.8rem; margin-bottom: 0.6rem; }
+        ul { margin: 1rem 1.5rem; }
+        li { margin-bottom: 0.5rem; }
         .code-box { background: #0f172a; color: #38bdf8; padding: 1rem; border-radius: 8px; direction: ltr; text-align: left; font-family: monospace; margin: 1rem 0; }
+        .back-link { display: inline-block; margin-top: 2rem; color: #2563eb; text-decoration: none; font-weight: 600; }
     </style>
 </head>
 <body>
@@ -25,7 +28,25 @@
     <article class="article-container">
         <h1>مفهوم نظام إدارة النسخ الموزع (Git)</h1>
         <div class="meta">بقلم: أميرة سويد | قسم: هندسة البرمجيات وإدارة النسخ</div>
-        <p>يُعد <strong>Git</strong> نظاماً موزعاً لإدارة النسخ (Distributed Version Control System) يتيح للمطورين تتبع التغييرات في الملفات البرمجية والعودة إلى أي نسخة سابقة بمرونة وأمان عالٍ.</p>
+        
+        <p>يُعد <strong>Git</strong> نظاماً موزعاً لإدارة النسخ (Distributed Version Control System) يتيح للمطورين تتبع جميع التغييرات التي تطرأ على الملفات البرمجية والعودة إلى أي نسخة سابقة بمرونة وأمان عالٍ.</p>
+
+        <h2>أهم مميزات استخدام Git في المشاريع البرمجية:</h2>
+        <ul>
+            <li><strong>العمل الموزع:</strong> يمتلك كل عضو في الفريق نسخة كاملة من المستودع وسجل التعديلات على جهازه المحلي.</li>
+            <li><strong>نظام الفروع (Branching):</strong> إمكانية العمل على ميزات أو صفحات مستقلة دون التأثير على النسخة الرئيسية المستقرة للمشروع.</li>
+            <li><strong>تتبع التاريخ بدقة:</strong> معرفة من قام بالتعديل ومتى وما هو التغيير الذي أُضيف بالضبط.</li>
+        </ul>
+
+        <h2>أبرز الأوامر الأساسية في Git:</h2>
+        <div class="code-box">
+            git init &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# تهيئة مستودع جديد<br>
+            git add . &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# تجهيز الملفات للحفظ<br>
+            git commit -m "" &nbsp;# حفظ نقطة استعادة في السجل<br>
+            git push &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# رفع التعديلات إلى GitHub
+        </div>
+
+        <a href="index.html" class="back-link">→ العودة إلى الصفحة الرئيسية</a>
     </article>
 </body>
 </html>
